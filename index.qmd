@@ -1,0 +1,15 @@
+---
+title: "Emergency Break Glass"
+format: html
+---
+
+Is your Cytek Aurora doing the following? 
+
+
+Hello everyone, my name is David Rach, I am at the University of Maryland Greenebaum Comprehensive Cancer Center, in Baltimore, Maryland, and this is the first video in our #Emergency#Break#Glass series. 
+
+These videos focus on occasional but recurrent issues that affect the Cytek Aurora's here at our flow cytometry core. They are primarily meant to serve as an emergency reference that we can point users to if they encounter an issues late in the evening or during the weekend  when we are not around. 
+
+If you are not at the University of Maryland, Baltimore, and you are not a staff member at your flow cytometry core. Stop! Please call the respective person in charge of your instrument and let them know what is going on, and follow their instructions accordingly. These are half-a-million dollar instruments, and staff typically not want a random users messing with them. 
+
+If you are on staff, do not attempt this if you are uncomfortable, or if you believe your warranty or service agreement may be voided in doing so. This is a temporary solution until your local field service engineer can arrive to diagnose the underlying issue. 
